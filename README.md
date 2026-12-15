@@ -150,3 +150,7 @@ Contributions are welcome! Here are ways you can contribute to this project:
 ## License
 
 This project is open source and available under the MIT License.
+
+---
+
+Made by [WoumBoum](https://github.com/WoumBoum), also the creator of [Syllo Edu](https://syllo-edu.app), a PDF reader with a voice AI tutor for studying.
